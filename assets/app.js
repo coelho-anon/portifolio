@@ -94,7 +94,15 @@ en:{
   k_tool: "Tool",
   k_store: "CodeCanyon",
   copy: "Copy address",
-  copied: "Copied!"
+  copied: "Copied!",
+  aria_theme: "Day / night",
+  aria_lang: "Language",
+  aria_main: "Main",
+  aria_player: "Player card",
+  aria_ach: "Achievements",
+  aria_skills: "Skills",
+  sg_front: "Front-end",
+  sg_tools: "Games & tools"
 },
 pt:{
   ct_t: "Entre em contato",
@@ -190,7 +198,15 @@ pt:{
   k_tool: "Ferramenta",
   k_store: "CodeCanyon",
   copy: "Copiar endereço",
-  copied: "Copiado!"
+  copied: "Copiado!",
+  aria_theme: "Alternar dia e noite",
+  aria_lang: "Idioma",
+  aria_main: "Principal",
+  aria_player: "Cartão do jogador",
+  aria_ach: "Destaques",
+  aria_skills: "Habilidades",
+  sg_front: "Front-end",
+  sg_tools: "Jogos e ferramentas"
 },
 es:{
   ct_t: "Ponte en contacto",
@@ -286,13 +302,22 @@ es:{
   k_tool: "Herramienta",
   k_store: "CodeCanyon",
   copy: "Copiar dirección",
-  copied: "¡Copiado!"
+  copied: "¡Copiado!",
+  aria_theme: "Alternar día y noche",
+  aria_lang: "Idioma",
+  aria_main: "Principal",
+  aria_player: "Tarjeta del jugador",
+  aria_ach: "Logros",
+  aria_skills: "Habilidades",
+  sg_front: "Front-end",
+  sg_tools: "Juegos y herramientas"
 }
 };
 const L={en:["f-us","English","en"],pt:["f-br","Português","pt-BR"],es:["f-es","Español","es"]};
 let cur="en";const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 function setLang(l){cur=l;document.documentElement.lang=L[l][2];
  $$("[data-i18n]").forEach(e=>{const v=T[l][e.dataset.i18n];if(v!==undefined)e.innerHTML=v});
+ $$("[data-i18n-aria]").forEach(e=>{const v=T[l][e.dataset.i18nAria];if(v!==undefined)e.setAttribute("aria-label",v)});
  $("#cf use").setAttribute("href","#"+L[l][0]);$("#lc").textContent=L[l][1];
  $$("#lm button").forEach(b=>b.setAttribute("aria-selected",b.dataset.lang===l));openL(false)}
 function openL(o){$("#lang").classList.toggle("open",o);$("#lb").setAttribute("aria-expanded",o)}
@@ -325,4 +350,5 @@ const hud=$("#hud");addEventListener("scroll",()=>hud.style.setProperty("--p",Ma
 const nav=[...$$(".hnav a")];$$("main section[id]").forEach(s=>new IntersectionObserver(es=>es.forEach(n=>{if(n.isIntersecting)nav.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+s.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe(s));
 /* Copy the email address and confirm in the current language. */
 const cb=$("#copy");if(cb)cb.addEventListener("click",()=>{const s=cb.querySelector("[data-i18n]");const t=s.textContent;navigator.clipboard.writeText(cb.dataset.copy).then(()=>{s.textContent=T[cur].copied;setTimeout(()=>{s.textContent=t},1800)},()=>{})});
-setLang("en");
+const n=(navigator.language||"en").slice(0,2).toLowerCase();
+setLang(["pt","es"].includes(n)?n:"en");

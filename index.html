@@ -5,12 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Thiago Silva · Front-End Developer</title>
 <meta name="description" content="Thiago Silva, Front-End Developer. Browser games and responsive websites with HTML, CSS and JavaScript. Web developer since 2021.">
-<meta name="claude:search" content="Portfólio v3 de Thiago Silva, desenvolvedor front-end, desenhado como uma fase de jogo em pixel art: céu, nuvens, coelho mascote, seleção de fases com os jogos Virtual Guy e Desfruit, linha do tempo, avaliações e contato. Inglês, português e espanhol, modo dia e noite.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Thiago Silva · Front-End Developer">
 <meta property="og:description" content="Browser games and responsive websites with HTML, CSS and JavaScript. Web developer since 2021.">
 <meta property="og:url" content="https://coelho-anon.github.io/portifolio/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://coelho-anon.github.io/portifolio/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://coelho-anon.github.io/portifolio/assets/og-image.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Thiago Silva","jobTitle":"Front-End Developer","knowsAbout":["HTML5","CSS3","JavaScript","Node.js","Construct 2","Browser games","Responsive web design"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,13 +49,13 @@
 <header class="hud" id="hud">
   <div class="wrap hud-in">
     <a class="brand" href="#top" aria-label="Thiago Silva"><span class="bunny"></span><span>THIAGO SILVA</span></a>
-    <nav class="hnav" aria-label="Main">
+    <nav class="hnav" data-i18n-aria="aria_main" aria-label="Main">
       <a href="#about" data-i18n="n_a">About</a><a href="#projects" data-i18n="n_p">Projects</a><a href="#contact" data-i18n="n_c">Contact</a>
     </nav>
     <div class="ctrl">
-      <button class="mini icon-only" id="tg" aria-label="Day / night" title="Day / night"><svg class="ico-i" aria-hidden="true"><use href="#i-sun"/></svg></button>
+      <button class="mini icon-only" id="tg" data-i18n-aria="aria_theme" aria-label="Day / night" title="Day / night"><svg class="ico-i" aria-hidden="true"><use href="#i-sun"/></svg></button>
       <div class="lang" id="lang">
-        <button class="mini" id="lb" aria-haspopup="listbox" aria-expanded="false" aria-label="Language"><svg class="flag" id="cf"><use href="#f-us"/></svg><span id="lc">English</span><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
+        <button class="mini" id="lb" aria-haspopup="listbox" aria-expanded="false" data-i18n-aria="aria_lang" aria-label="Language"><svg class="flag" id="cf"><use href="#f-us"/></svg><span id="lc">English</span><svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg></button>
         <div class="menu" role="listbox" id="lm">
           <button role="option" data-lang="pt" aria-selected="false"><svg class="flag"><use href="#f-br"/></svg>Português</button>
           <button role="option" data-lang="en" aria-selected="true"><svg class="flag"><use href="#f-us"/></svg>English</button>
@@ -82,9 +85,9 @@
       </div>
     </div>
     <aside class="hero-side rv">
-      <div class="panel card" aria-label="Player card">
+      <div class="panel card" data-i18n-aria="aria_player" aria-label="Player card">
         <div class="top"><span>PLAYER 1</span><span>LV.5</span></div>
-        <div class="pic"><img src="assets/avatar.jpg" alt="Thiago Silva"></div>
+        <div class="pic"><img src="assets/avatar.jpg" width="144" height="145" fetchpriority="high" alt="Thiago Silva"></div>
         <dl>
           <dt data-i18n="c1">Class</dt><dd data-i18n="r1">Front-End Developer</dd>
           <dt data-i18n="c2">On the web</dt><dd data-i18n="r2">since 2021</dd>
@@ -104,21 +107,23 @@
       <p class="kick">SKILLS</p>
       <h3 data-i18n="sk_t">Skills</h3>
       <p class="hs" data-i18n="sk_s"></p>
-      <div class="sks">
-        <span class="sk" style="--c:#e44d26">HTML5</span><span class="sk" style="--c:#1572b6">CSS3</span><span class="sk" style="--c:#f7df1e">JavaScript</span>
-        <span class="sk" style="--c:#3c873a">Responsive Web</span><span class="sk" style="--c:#00a3a3">Construct 2</span><span class="sk" style="--c:#ff5d8f">Git &amp; GitHub</span>
+      <div class="sk-groups">
+        <div class="sk-group"><b data-i18n="sg_front">Front-end</b>
+          <div class="sks"><span class="sk" style="--c:#e44d26">HTML5</span><span class="sk" style="--c:#1572b6">CSS3</span><span class="sk" style="--c:#f7df1e">JavaScript</span><span class="sk" style="--c:#3c873a">Responsive Web</span></div></div>
+        <div class="sk-group"><b data-i18n="sg_tools">Jogos e ferramentas</b>
+          <div class="sks"><span class="sk" style="--c:#00a3a3">Construct 2</span><span class="sk" style="--c:#ff5d8f">Git &amp; GitHub</span></div></div>
       </div>
     </div>
     <div class="panel hbox rv">
       <p class="kick">EDUCATION</p>
       <h3 data-i18n="ed_t">Studies and education</h3>
-      <div class="er"><img class="bd" src="assets/descomplica.png" alt="Descomplica"><div><b data-i18n="e1t"></b><span data-i18n="e1s"></span></div></div>
+      <div class="er"><img class="bd" src="assets/descomplica.png" width="207" height="249" loading="lazy" alt="Descomplica"><div><b data-i18n="e1t"></b><span data-i18n="e1s"></span></div></div>
       <div class="er"><span class="yr">2018</span><div><b data-i18n="e2t"></b><span data-i18n="e2s"></span></div></div>
-      <div class="er"><img class="bd" src="assets/w3schools.png" alt="W3Schools"><div><b>W3Schools</b><span data-i18n="e3s"></span></div></div>
+      <div class="er"><img class="bd" src="assets/w3schools.png" width="207" height="212" loading="lazy" alt="W3Schools"><div><b>W3Schools</b><span data-i18n="e3s"></span></div></div>
     </div>
   </div>
   <div class="wrap hero-3 rv">
-    <div class="proof" aria-label="Achievements">
+    <div class="proof" data-i18n-aria="aria_ach" aria-label="Achievements">
       <div class="pf"><b class="n">3</b><span data-i18n="pf1"></span></div>
       <div class="pf"><b class="n">8</b><span data-i18n="pf2"></span></div>
       <div class="pf"><b class="n">2021</b><span data-i18n="pf3"></span></div>
@@ -134,7 +139,7 @@
       <p class="kick">QUEST LOG</p>
       <h2 data-i18n="at">About me</h2>
       <div class="panel bio" style="margin-top:1.4rem"><p data-i18n="bio1"></p><p data-i18n="bio2"></p></div>
-      <div class="inv" aria-label="Skills"><span class="slot">HTML5</span><span class="slot">CSS3</span><span class="slot">JavaScript</span><span class="slot">Responsive Web</span><span class="slot">Construct 2</span><span class="slot">Git &amp; GitHub</span></div>
+      <div class="inv" data-i18n-aria="aria_skills" aria-label="Skills"><span class="slot">HTML5</span><span class="slot">CSS3</span><span class="slot">JavaScript</span><span class="slot">Responsive Web</span><span class="slot">Construct 2</span><span class="slot">Git &amp; GitHub</span></div>
     </div>
     <ol class="log rv" style="margin-top:3.2rem">
       <li><b>2018</b><span data-i18n="l1"></span></li>
@@ -154,7 +159,7 @@
     <div class="p-grid">
       <article class="p-card rv" style="--art:#e6e0ff">
         <div class="p-media">
-          <img class="is-icon" src="https://raw.githubusercontent.com/coelho-anon/Leitor-de-PDF/main/icon-512.png" alt="Leitor de PDF app icon">
+          <img class="is-icon" src="https://raw.githubusercontent.com/coelho-anon/Leitor-de-PDF/main/icon-512.png" width="512" height="512" loading="lazy" alt="Leitor de PDF app icon">
           <span class="p-type" data-i18n="tag_app">WEB APP</span>
         </div>
         <div class="p-body">
@@ -169,7 +174,7 @@
       </article>
       <article class="p-card rv" style="--art:#bfeaff">
         <div class="p-media">
-          <img class="is-icon" src="https://raw.githubusercontent.com/coelho-anon/Block-Break/main/break-fruit-icon-512.png" alt="Break Fruit game icon">
+          <img class="is-icon" src="https://raw.githubusercontent.com/coelho-anon/Block-Break/main/break-fruit-icon-512.png" width="512" height="512" loading="lazy" alt="Break Fruit game icon">
           <span class="p-type" data-i18n="tag_game">HTML5 GAME</span>
         </div>
         <div class="p-body">
@@ -183,7 +188,7 @@
       </article>
       <article class="p-card rv" style="--art:#0d1b3d">
         <div class="p-media">
-          <img src="https://raw.githubusercontent.com/coelho-anon/2048-game/main/screenshots/desktop.png" alt="2048 Impact Edition gameplay screenshot">
+          <img src="https://raw.githubusercontent.com/coelho-anon/2048-game/main/screenshots/desktop.png" loading="lazy" alt="2048 Impact Edition gameplay screenshot">
           <span class="p-type" data-i18n="tag_game">HTML5 GAME</span>
         </div>
         <div class="p-body">

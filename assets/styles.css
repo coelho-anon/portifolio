@@ -98,10 +98,9 @@ footer{background:#0b1b3a;color:#fff;text-align:center;padding:1.2rem 1rem calc(
 
 @media (max-width:860px){
   .hero-g,.about-g{grid-template-columns:1fr}
-  .hnav{display:none}
   .card{max-width:340px;transform:rotate(1deg)}
 }
-@media (max-width:480px){#lc{display:none}.inv{grid-template-columns:repeat(2,1fr)}.brand span{display:none}}
+@media (max-width:480px){.hnav{gap:.7rem;font-size:.92rem}#lc{display:none}.inv{grid-template-columns:repeat(2,1fr)}.brand span{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 
 /* ---- Hero v4: legibility + emphasis ---- */
@@ -210,3 +209,10 @@ footer{background:#0b1b3a;color:#fff;text-align:center;padding:1.2rem 1rem calc(
 @media(max-width:1000px){.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:900px){.p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-card{grid-template-columns:1fr}}
 @media(max-width:600px){.p-grid,.s-grid{grid-template-columns:1fr}.p-media img.is-icon{width:40%}}
+
+/* ---- Skill groups ---- */
+.sk-groups{display:grid;gap:1.1rem;margin-top:.2rem}
+.sk-group b{display:block;font:700 .95rem "Pixelify Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:.5rem}
+
+/* Keep intrinsic aspect ratio when width/height attributes are set */
+.card .pic img,.bd{height:auto}
