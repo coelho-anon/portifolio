@@ -26,7 +26,7 @@ en:{
   n_c: "Contact",
   say: "I build browser games and responsive websites with HTML, CSS and JavaScript.",
   sub: "Web developer since 2021. Now leveling up with a degree in Systems Analysis and Development.",
-  b_p: "▶ View projects",
+  b_p: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> View projects",
   b_c: "Contact me",
   cv: "Resume",
   c1: "Class",
@@ -56,7 +56,7 @@ en:{
   g2: "Memory",
   sp: "Plays on",
   pl: "Desktop + mobile",
-  play: "▶ Play",
+  play: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Play",
   code: "Code",
   rt: "What players say",
   q1: "this game is really addictive",
@@ -68,7 +68,7 @@ en:{
   desc_reader: "A browser-based book and PDF reader, designed as an installable PWA.",
   desc_break: "A fruit-themed block-breaking game with arcade gameplay and online score ranking.",
   desc_2048: "A cyberpunk take on 2048, with combo chains, visual feedback and a global leaderboard.",
-  open_app: "▶ Open app",
+  open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Open app",
   more_kick: "SIDE QUESTS",
   more_title: "More projects",
   more_desc: "Smaller experiments, websites and games from my portfolio.",
@@ -80,15 +80,29 @@ en:{
   mini_desfruit: "Published on CodeCanyon",
   mini_virtual: "Published on CodeCanyon",
   mini_suika: "Published game · CodeCanyon",
-  email_me: "Email me",
+  email_me: "Send email",
   github_contact: "Explore my code and projects",
   ct: "Contact",
-  cd: "Got a role, a project or feedback? Send a message and I'll write back.",
+  cd: "Have a role, a project or feedback? Send me an email.",
   fn: "Name",
   fe: "Email",
   fm: "Message",
-  send: "▶ Send",
-  ok: "Message sent. Thanks!"
+  send: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Send",
+  ok: "Message sent. Thanks!",
+  k_game: "Game",
+  k_site: "Website",
+  k_tool: "Tool",
+  k_store: "CodeCanyon",
+  copy: "Copy address",
+  copied: "Copied!",
+  aria_theme: "Day / night",
+  aria_lang: "Language",
+  aria_main: "Main",
+  aria_player: "Player card",
+  aria_ach: "Achievements",
+  aria_skills: "Skills",
+  sg_front: "Front-end",
+  sg_tools: "Games & tools"
 },
 pt:{
   ct_t: "Entre em contato",
@@ -116,7 +130,7 @@ pt:{
   n_c: "Contato",
   say: "Crio jogos para navegador e sites responsivos com HTML, CSS e JavaScript.",
   sub: "Desenvolvedor web desde 2021. Agora evoluindo na faculdade de Análise e Desenvolvimento de Sistemas.",
-  b_p: "▶ Ver projetos",
+  b_p: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Ver projetos",
   b_c: "Fale comigo",
   cv: "Currículo",
   c1: "Classe",
@@ -146,7 +160,7 @@ pt:{
   g2: "Memória",
   sp: "Roda em",
   pl: "Desktop + celular",
-  play: "▶ Jogar",
+  play: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Jogar",
   code: "Código",
   rt: "O que os jogadores dizem",
   q1: "esse jogo é muito viciante cara",
@@ -158,7 +172,7 @@ pt:{
   desc_reader: "Um leitor de livros e PDFs no navegador, desenvolvido como PWA instalável.",
   desc_break: "Um jogo de quebrar blocos com tema de frutas, jogabilidade arcade e ranking online.",
   desc_2048: "Uma versão cyberpunk do 2048, com combos, efeitos visuais e ranking global.",
-  open_app: "▶ Abrir aplicativo",
+  open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Abrir aplicativo",
   more_kick: "MISSÕES SECUNDÁRIAS",
   more_title: "Mais projetos",
   more_desc: "Experimentos menores, sites e jogos que também fazem parte do meu portfólio.",
@@ -173,12 +187,26 @@ pt:{
   email_me: "Enviar e-mail",
   github_contact: "Explore meus códigos e projetos",
   ct: "Contato",
-  cd: "Tem uma vaga, um projeto ou um feedback? Mande uma mensagem e eu respondo.",
+  cd: "Tem uma vaga, um projeto ou um feedback? Me manda um e-mail.",
   fn: "Nome",
   fe: "E-mail",
   fm: "Mensagem",
-  send: "▶ Enviar",
-  ok: "Mensagem enviada. Obrigado!"
+  send: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Enviar",
+  ok: "Mensagem enviada. Obrigado!",
+  k_game: "Jogo",
+  k_site: "Site",
+  k_tool: "Ferramenta",
+  k_store: "CodeCanyon",
+  copy: "Copiar endereço",
+  copied: "Copiado!",
+  aria_theme: "Alternar dia e noite",
+  aria_lang: "Idioma",
+  aria_main: "Principal",
+  aria_player: "Cartão do jogador",
+  aria_ach: "Destaques",
+  aria_skills: "Habilidades",
+  sg_front: "Front-end",
+  sg_tools: "Jogos e ferramentas"
 },
 es:{
   ct_t: "Ponte en contacto",
@@ -206,7 +234,7 @@ es:{
   n_c: "Contacto",
   say: "Creo juegos para navegador y sitios web responsivos con HTML, CSS y JavaScript.",
   sub: "Desarrollador web desde 2021. Ahora subiendo de nivel con la carrera de Análisis y Desarrollo de Sistemas.",
-  b_p: "▶ Ver proyectos",
+  b_p: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Ver proyectos",
   b_c: "Contáctame",
   cv: "Currículum",
   c1: "Clase",
@@ -236,7 +264,7 @@ es:{
   g2: "Memoria",
   sp: "Funciona en",
   pl: "Escritorio + móvil",
-  play: "▶ Jugar",
+  play: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Jugar",
   code: "Código",
   rt: "Lo que dicen los jugadores",
   q1: "este juego es muy adictivo",
@@ -248,7 +276,7 @@ es:{
   desc_reader: "Un lector de libros y PDF en el navegador, desarrollado como PWA instalable.",
   desc_break: "Un juego de romper bloques con temática de frutas, estilo arcade y clasificación en línea.",
   desc_2048: "Una versión cyberpunk de 2048, con combos, efectos visuales y clasificación global.",
-  open_app: "▶ Abrir aplicación",
+  open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Abrir aplicación",
   more_kick: "MISIONES SECUNDARIAS",
   more_title: "Más proyectos",
   more_desc: "Experimentos más pequeños, sitios web y juegos de mi portafolio.",
@@ -263,18 +291,33 @@ es:{
   email_me: "Enviar correo",
   github_contact: "Explora mi código y proyectos",
   ct: "Contacto",
-  cd: "¿Tienes una vacante, un proyecto o un comentario? Envía un mensaje y te respondo.",
+  cd: "¿Tienes una vacante, un proyecto o un comentario? Escríbeme un correo.",
   fn: "Nombre",
   fe: "Correo",
   fm: "Mensaje",
-  send: "▶ Enviar",
-  ok: "Mensaje enviado. ¡Gracias!"
+  send: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Enviar",
+  ok: "Mensaje enviado. ¡Gracias!",
+  k_game: "Juego",
+  k_site: "Sitio",
+  k_tool: "Herramienta",
+  k_store: "CodeCanyon",
+  copy: "Copiar dirección",
+  copied: "¡Copiado!",
+  aria_theme: "Alternar día y noche",
+  aria_lang: "Idioma",
+  aria_main: "Principal",
+  aria_player: "Tarjeta del jugador",
+  aria_ach: "Logros",
+  aria_skills: "Habilidades",
+  sg_front: "Front-end",
+  sg_tools: "Juegos y herramientas"
 }
 };
 const L={en:["f-us","English","en"],pt:["f-br","Português","pt-BR"],es:["f-es","Español","es"]};
 let cur="en";const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 function setLang(l){cur=l;document.documentElement.lang=L[l][2];
  $$("[data-i18n]").forEach(e=>{const v=T[l][e.dataset.i18n];if(v!==undefined)e.innerHTML=v});
+ $$("[data-i18n-aria]").forEach(e=>{const v=T[l][e.dataset.i18nAria];if(v!==undefined)e.setAttribute("aria-label",v)});
  $("#cf use").setAttribute("href","#"+L[l][0]);$("#lc").textContent=L[l][1];
  $$("#lm button").forEach(b=>b.setAttribute("aria-selected",b.dataset.lang===l));openL(false)}
 function openL(o){$("#lang").classList.toggle("open",o);$("#lb").setAttribute("aria-expanded",o)}
@@ -283,7 +326,7 @@ $$("#lm button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lan
 document.addEventListener("click",e=>{if(!$("#lang").contains(e.target))openL(false)});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")openL(false)});
 function isNight(){const r=document.documentElement;return r.dataset.theme?r.dataset.theme==="night":matchMedia("(prefers-color-scheme: dark)").matches}
-function syncTg(){$("#tg").textContent=isNight()?"☾":"☀"}
+function syncTg(){$("#tg").innerHTML=isNight()?'<svg class="ico-i" aria-hidden="true"><use href="#i-moon"/></svg>':'<svg class="ico-i" aria-hidden="true"><use href="#i-sun"/></svg>'}
 $("#tg").addEventListener("click",()=>{document.documentElement.dataset.theme=isNight()?"day":"night";syncTg()});syncTg();
 
 /* Pixel bunny (the @coelho mascot) */
@@ -305,5 +348,7 @@ $$(".rv").forEach(e=>io.observe(e));
 
 const hud=$("#hud");addEventListener("scroll",()=>hud.style.setProperty("--p",Math.min(1,scrollY/(document.documentElement.scrollHeight-innerHeight||1))),{passive:true});
 const nav=[...$$(".hnav a")];$$("main section[id]").forEach(s=>new IntersectionObserver(es=>es.forEach(n=>{if(n.isIntersecting)nav.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+s.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe(s));
-/* Contact uses direct email and profile links. */
-setLang("en");
+/* Copy the email address and confirm in the current language. */
+const cb=$("#copy");if(cb)cb.addEventListener("click",()=>{const s=cb.querySelector("[data-i18n]");const t=s.textContent;navigator.clipboard.writeText(cb.dataset.copy).then(()=>{s.textContent=T[cur].copied;setTimeout(()=>{s.textContent=t},1800)},()=>{})});
+const n=(navigator.language||"en").slice(0,2).toLowerCase();
+setLang(["pt","es"].includes(n)?n:"en");
