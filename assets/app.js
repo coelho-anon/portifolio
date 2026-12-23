@@ -11,7 +11,7 @@ en:{
   sk_s: "The technologies I use to build games and websites.",
   ed_t: "Studies and education",
   e1t: "ADS · Systems Analysis and Development",
-  e1s: "Descomplica · in progress",
+  e1s: "UniAmérica + Descomplica · in progress",
   e2t: "Technical course",
   e2s: "Completed alongside high school",
   e3s: "Web development learning",
@@ -65,7 +65,7 @@ en:{
   cq: "Recognized for Code Quality by SPGames.",
   tag_app: "WEB APP",
   tag_game: "HTML5 GAME",
-  desc_reader: "A browser-based book and PDF reader, designed as an installable PWA.",
+  desc_reader: "A browser-based book and PDF reader, with audio and offline support, installable as a PWA.",
   desc_break: "A fruit-themed block-breaking game with arcade gameplay and online score ranking.",
   desc_2048: "A cyberpunk take on 2048, with combo chains, visual feedback and a global leaderboard.",
   open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Open app",
@@ -102,7 +102,11 @@ en:{
   aria_ach: "Achievements",
   aria_skills: "Skills",
   sg_front: "Front-end",
-  sg_tools: "Games & tools"
+  sg_tools: "Games & tools",
+  mc_t: "Programmer",
+  mc_s: "Microcertificate · Universidade Descomplica",
+  sg_lang: "Languages",
+  lang_line: "Spanish: advanced (B2) · English: intermediate (B1)"
 },
 pt:{
   ct_t: "Entre em contato",
@@ -115,7 +119,7 @@ pt:{
   sk_s: "As tecnologias que uso para criar jogos e sites.",
   ed_t: "Estudos e formação",
   e1t: "ADS · Análise e Desenvolvimento de Sistemas",
-  e1s: "Descomplica · em andamento",
+  e1s: "UniAmérica + Descomplica · em andamento",
   e2t: "Curso técnico",
   e2s: "Concluído junto com o ensino médio",
   e3s: "Aprendizado em desenvolvimento web",
@@ -169,7 +173,7 @@ pt:{
   cq: "Reconhecido por Qualidade de Código pela SPGames.",
   tag_app: "APLICAÇÃO WEB",
   tag_game: "JOGO HTML5",
-  desc_reader: "Um leitor de livros e PDFs no navegador, desenvolvido como PWA instalável.",
+  desc_reader: "Leitor de livros e PDF no navegador, com áudio e suporte offline, instalável como PWA.",
   desc_break: "Um jogo de quebrar blocos com tema de frutas, jogabilidade arcade e ranking online.",
   desc_2048: "Uma versão cyberpunk do 2048, com combos, efeitos visuais e ranking global.",
   open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Abrir aplicativo",
@@ -206,7 +210,11 @@ pt:{
   aria_ach: "Destaques",
   aria_skills: "Habilidades",
   sg_front: "Front-end",
-  sg_tools: "Jogos e ferramentas"
+  sg_tools: "Jogos e ferramentas",
+  mc_t: "Programmer",
+  mc_s: "Microcertificado · Universidade Descomplica",
+  sg_lang: "Idiomas",
+  lang_line: "Espanhol: avançado (B2) · Inglês: intermediário (B1)"
 },
 es:{
   ct_t: "Ponte en contacto",
@@ -219,7 +227,7 @@ es:{
   sk_s: "Las tecnologías que uso para crear juegos y sitios web.",
   ed_t: "Estudios y formación",
   e1t: "ADS · Análisis y Desarrollo de Sistemas",
-  e1s: "Descomplica · en curso",
+  e1s: "UniAmérica + Descomplica · en curso",
   e2t: "Curso técnico",
   e2s: "Completado junto con la secundaria",
   e3s: "Aprendizaje en desarrollo web",
@@ -273,7 +281,7 @@ es:{
   cq: "Reconocido por Calidad de Código por SPGames.",
   tag_app: "APLICACIÓN WEB",
   tag_game: "JUEGO HTML5",
-  desc_reader: "Un lector de libros y PDF en el navegador, desarrollado como PWA instalable.",
+  desc_reader: "Lector de libros y PDF en el navegador, con audio y uso sin conexión, instalable como PWA.",
   desc_break: "Un juego de romper bloques con temática de frutas, estilo arcade y clasificación en línea.",
   desc_2048: "Una versión cyberpunk de 2048, con combos, efectos visuales y clasificación global.",
   open_app: "<svg class=\"ico-i\" aria-hidden=\"true\"><use href=\"#i-play\"/></svg> Abrir aplicación",
@@ -310,7 +318,11 @@ es:{
   aria_ach: "Logros",
   aria_skills: "Habilidades",
   sg_front: "Front-end",
-  sg_tools: "Juegos y herramientas"
+  sg_tools: "Juegos y herramientas",
+  mc_t: "Programmer",
+  mc_s: "Microcertificado · Universidade Descomplica",
+  sg_lang: "Idiomas",
+  lang_line: "Español: avanzado (B2) · Inglés: intermedio (B1)"
 }
 };
 const L={en:["f-us","English","en"],pt:["f-br","Português","pt-BR"],es:["f-es","Español","es"]};
