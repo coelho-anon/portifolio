@@ -216,3 +216,7 @@ footer{background:#0b1b3a;color:#fff;text-align:center;padding:1.2rem 1rem calc(
 
 /* Keep intrinsic aspect ratio when width/height attributes are set */
 .card .pic img,.bd{height:auto}
+
+/* Timeline: only the year/title is bold, the description reads at normal weight */
+.log li span{font-weight:400}
+.lang-line{font-size:1rem;color:var(--ink)}
