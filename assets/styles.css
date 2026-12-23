@@ -289,3 +289,23 @@ svg.slot-ico{color:var(--ink)}
 .stage-pc .dev-pc{left:50%;top:50%;width:84%;aspect-ratio:1349/593;transform:translate(-50%,-50%)}
 @media (max-width:600px){.p-media{aspect-ratio:4/3}}
 @media (prefers-reduced-motion:reduce){.reel img{animation:none}.reel img:first-child{opacity:1}}
+
+/* ---- projetos em destaque: linha larga com palco grande (imagem à esquerda, texto à direita) ---- */
+.dev-pc{border-radius:2.4%;background:#15171f;border:2px solid #2b3140}
+.dev-pc .scr{inset:2% 2% 7% 2%;border-radius:.6%}
+.dev-pc::before{content:"";position:absolute;left:50%;top:100%;width:14%;height:12%;transform:translateX(-50%);background:linear-gradient(#2b3140,#171b26)}
+.dev-pc::after{content:"";position:absolute;left:50%;top:112%;width:32%;height:3.5%;transform:translateX(-50%);background:#2b3140;border-radius:999px}
+.stage-pc .dev-pc{top:46%;width:84%;aspect-ratio:2.15}
+.stage-pc-phone .dev-pc{left:3%;top:44%;width:60%;aspect-ratio:2.15;transform:translateY(-50%)}
+.stage-pc-phone .dev-phone{right:4%;bottom:8%;height:86%;aspect-ratio:9/19.5}
+.stage-phone{aspect-ratio:1/1}
+.stage-phone .dev-phone{top:11%;height:84%}
+.p-media.stage-pc,.p-media.stage-pc-phone{aspect-ratio:4/3}
+@media (min-width:900px){
+  .p-grid{grid-template-columns:1fr;gap:2.4rem}
+  .p-card{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto;align-items:center}
+  .p-media{grid-column:1;grid-row:1/3;align-self:start}
+  .p-body{grid-column:2;grid-row:1;align-self:end}
+  .p-actions{grid-column:2;grid-row:2;align-self:start}
+}
+@media (max-width:600px){.p-media.stage-pc,.p-media.stage-pc-phone{aspect-ratio:4/3}.p-media.stage-phone{aspect-ratio:1/1}}
