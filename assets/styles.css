@@ -252,18 +252,6 @@ svg.slot-ico{color:var(--ink)}
 .cv-btns{grid-column:1/-1;display:flex;gap:.6rem;flex-wrap:wrap}
 .cv-btns .px{font-size:.98rem;padding:.5rem .85rem}
 
-/* ---- mockups de dispositivos (percentuais: escalam com o card) ---- */
-.mock{position:absolute;inset:0}
-.dev{position:absolute;margin:0;background:#0b1b3a;box-shadow:4px 4px 0 rgba(11,27,58,.35)}
-.dev .scr{position:absolute;inset:3.5%;overflow:hidden;background:rgba(255,255,255,.14)}
-.dev .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.dev-pc{left:7%;top:20%;width:66%;aspect-ratio:9/4;border-radius:2.5% 2.5% 1.2% 1.2%}
-
-.dev-tab{left:56%;top:34%;width:23%;aspect-ratio:3/4;border-radius:6%}
-.dev-phone{left:80%;top:44%;width:13%;aspect-ratio:9/19.5;border-radius:14%}
-.dev-phone .scr{inset:4.5%;border-radius:9%}
-.dev-tab .scr{inset:4.5%}
-
 /* ---- responsivo: empilha o herói, ajusta cabeçalho e títulos em telas pequenas ---- */
 @media (max-width:900px){
   .hero-g,.about-g{grid-template-columns:minmax(0,1fr)}
@@ -280,3 +268,24 @@ svg.slot-ico{color:var(--ink)}
   .proof{grid-template-columns:1fr 1fr}
   .hero-g>div,.hero-side,.hero-side .card{min-width:0;width:100%}
 }
+
+/* ---- cards de projeto: palco único com proporção fixa; mockups por dispositivo ---- */
+.p-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--art);height:auto}
+.dev{position:absolute;margin:0;background:#0b1b3a;border:2px solid rgba(255,255,255,.16);box-shadow:6px 6px 0 rgba(11,27,58,.45)}
+.dev .scr{position:absolute;inset:3.2%;overflow:hidden;background:#06101f}
+.dev .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.dev-pc{border-radius:2.4%}
+.dev-pc .scr{border-radius:.8%}
+.dev-phone{border-radius:11%}
+.dev-phone .scr{inset:3.4%;border-radius:8%}
+/* Leitor: só celular, quatro telas em rotação suave */
+.stage-phone .dev-phone{left:50%;top:17%;height:80%;aspect-ratio:9/19.5;transform:translateX(-50%)}
+.reel img{position:absolute;inset:0;width:100%;height:100%;opacity:0;animation:reel 12s infinite}
+@keyframes reel{0%{opacity:0}2%{opacity:1}23%{opacity:1}25%{opacity:0}100%{opacity:0}}
+/* Break Fruit: PC + celular */
+.stage-pc-phone .dev-pc{left:5%;top:27%;width:68%;aspect-ratio:1350/597}
+.stage-pc-phone .dev-phone{right:7%;bottom:8%;height:76%;aspect-ratio:9/19.5}
+/* 2048: só PC, centralizado */
+.stage-pc .dev-pc{left:50%;top:50%;width:84%;aspect-ratio:1349/593;transform:translate(-50%,-50%)}
+@media (max-width:600px){.p-media{aspect-ratio:4/3}}
+@media (prefers-reduced-motion:reduce){.reel img{animation:none}.reel img:first-child{opacity:1}}
