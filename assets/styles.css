@@ -251,3 +251,32 @@ svg.slot-ico{color:var(--ink)}
 .cv-txt{min-width:0}
 .cv-btns{grid-column:1/-1;display:flex;gap:.6rem;flex-wrap:wrap}
 .cv-btns .px{font-size:.98rem;padding:.5rem .85rem}
+
+/* ---- mockups de dispositivos (percentuais: escalam com o card) ---- */
+.mock{position:absolute;inset:0}
+.dev{position:absolute;margin:0;background:#0b1b3a;box-shadow:4px 4px 0 rgba(11,27,58,.35)}
+.dev .scr{position:absolute;inset:3.5%;overflow:hidden;background:rgba(255,255,255,.14)}
+.dev .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.dev-pc{left:7%;top:13%;width:60%;aspect-ratio:16/10;border-radius:2.5% 2.5% 1.2% 1.2%}
+.dev-pc::after{content:"";position:absolute;left:44%;top:100%;width:12%;height:7%;background:#0b1b3a}
+.dev-tab{left:52%;top:26%;width:23%;aspect-ratio:3/4;border-radius:6%}
+.dev-phone{left:77%;top:40%;width:13%;aspect-ratio:9/19.5;border-radius:14%}
+.dev-phone .scr{inset:4.5%;border-radius:9%}
+.dev-tab .scr{inset:4.5%}
+
+/* ---- responsivo: empilha o herói, ajusta cabeçalho e títulos em telas pequenas ---- */
+@media (max-width:900px){
+  .hero-g,.about-g{grid-template-columns:minmax(0,1fr)}
+  .hero-side{max-width:560px}
+  .hero-2{grid-template-columns:minmax(0,1fr)}
+  .hero h1{font-size:clamp(2.6rem,11vw,5rem)}
+}
+@media (max-width:480px){
+  .hud-in{gap:.4rem}
+  .ctrl{gap:.35rem}
+  .mini{padding:0 .5rem;height:34px}
+  .hnav{gap:.6rem}
+  .hero h1{font-size:clamp(2.4rem,13vw,3.6rem)}
+  .proof{grid-template-columns:1fr 1fr}
+  .hero-g>div,.hero-side,.hero-side .card{min-width:0;width:100%}
+}
