@@ -269,56 +269,22 @@ svg.slot-ico{color:var(--ink)}
   .hero-g>div,.hero-side,.hero-side .card{min-width:0;width:100%}
 }
 
-/* ---- cards de projeto: palco único com proporção fixa; mockups por dispositivo ---- */
-.p-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--art);height:auto}
-.dev{position:absolute;margin:0;background:#0b1b3a;border:2px solid rgba(255,255,255,.16);box-shadow:6px 6px 0 rgba(11,27,58,.45)}
-.dev .scr{position:absolute;inset:3.2%;overflow:hidden;background:#06101f}
-.dev .scr img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-.dev-pc{border-radius:2.4%}
-.dev-pc .scr{border-radius:.8%}
-.dev-phone{border-radius:11%}
-.dev-phone .scr{inset:3.4%;border-radius:8%}
-/* Leitor: só celular, quatro telas em rotação suave */
-.stage-phone .dev-phone{left:50%;top:17%;height:80%;aspect-ratio:9/19.5;transform:translateX(-50%)}
-.reel img{position:absolute;inset:0;width:100%;height:100%;opacity:0;animation:reel 12s infinite}
-@keyframes reel{0%{opacity:0}2%{opacity:1}23%{opacity:1}25%{opacity:0}100%{opacity:0}}
-/* Break Fruit: PC + celular */
-.stage-pc-phone .dev-pc{left:5%;top:27%;width:68%;aspect-ratio:1350/597}
-.stage-pc-phone .dev-phone{right:7%;bottom:8%;height:76%;aspect-ratio:9/19.5}
-/* 2048: só PC, centralizado */
-.stage-pc .dev-pc{left:50%;top:50%;width:84%;aspect-ratio:1349/593;transform:translate(-50%,-50%)}
-@media (max-width:600px){.p-media{aspect-ratio:4/3}}
-@media (prefers-reduced-motion:reduce){.reel img{animation:none}.reel img:first-child{opacity:1}}
-
-/* ---- projetos em destaque: linha larga com palco grande (imagem à esquerda, texto à direita) ---- */
-.dev-pc{border-radius:2.4%;background:#15171f;border:2px solid #2b3140}
-.dev-pc .scr{inset:2% 2% 7% 2%;border-radius:.6%}
-.dev-pc::before{content:"";position:absolute;left:50%;top:100%;width:14%;height:12%;transform:translateX(-50%);background:linear-gradient(#2b3140,#171b26)}
-.dev-pc::after{content:"";position:absolute;left:50%;top:112%;width:32%;height:3.5%;transform:translateX(-50%);background:#2b3140;border-radius:999px}
-.stage-pc .dev-pc{top:46%;width:84%;aspect-ratio:2.15}
-.stage-pc-phone .dev-pc{left:3%;top:44%;width:60%;aspect-ratio:2.15;transform:translateY(-50%)}
-.stage-pc-phone .dev-phone{right:4%;bottom:8%;height:86%;aspect-ratio:9/19.5}
+/* ---- projetos em destaque: linha larga; aparelhos 3D pré-renderizados, sem fundo (tools/render3d) ---- */
+.p-media{position:relative;aspect-ratio:4/3;height:auto;background:none;border:0;overflow:visible}
+.p-media>img,.reel img{position:absolute;inset:4%;width:92%;height:92%;object-fit:contain}
+.reel{position:absolute;inset:0}
 .stage-phone{aspect-ratio:1/1}
-.stage-phone .dev-phone{top:11%;height:84%}
-.p-media.stage-pc,.p-media.stage-pc-phone{aspect-ratio:4/3}
+.reel img{opacity:0;animation:reel 12s infinite}
+@keyframes reel{0%{opacity:0}2%{opacity:1}25%{opacity:1}27%{opacity:0}100%{opacity:0}}
+.p-type{z-index:1}
 @media (min-width:900px){
   .p-grid{grid-template-columns:1fr;gap:2.4rem}
   .p-card{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto;align-items:center}
-  .p-media{grid-column:1;grid-row:1/3;align-self:start}
+  .p-media{grid-column:1;grid-row:1/3}
   .p-body{grid-column:2;grid-row:1;align-self:end}
   .p-actions{grid-column:2;grid-row:2;align-self:start}
 }
-@media (max-width:600px){.p-media.stage-pc,.p-media.stage-pc-phone{aspect-ratio:4/3}.p-media.stage-phone{aspect-ratio:1/1}}
-
-/* ---- dispositivos sem fundo: palco transparente, ângulo 3D e sombra suave ---- */
-.p-media{background:none;overflow:visible}
-.tilt{position:absolute;inset:0;transform-style:preserve-3d;filter:drop-shadow(0 26px 26px rgba(11,27,58,.28)) drop-shadow(0 6px 8px rgba(11,27,58,.14))}
-.stage-phone .tilt{transform:perspective(1400px) rotateY(-24deg) rotateX(5deg)}
-.stage-pc .tilt{transform:perspective(1600px) rotateY(-16deg) rotateX(6deg)}
-.stage-pc-phone .tilt{transform:perspective(1600px) rotateY(-14deg) rotateX(5deg)}
-.dev{box-shadow:none;border:none;background:linear-gradient(150deg,#3a4152,#0c0f16 60%)}
-.dev-pc{border:none;background:linear-gradient(150deg,#3a4152,#0c0f16 60%)}
-.dev::before,.dev-pc::before,.dev-pc::after{background:linear-gradient(#3a4152,#141821)}
-.dev .scr::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(118deg,rgba(255,255,255,.08) 0%,rgba(255,255,255,0) 34%)}
-.dev-phone{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.22)}
-.dev-pc{box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.18)}
+@media (prefers-reduced-motion:reduce){.reel img{animation:none!important}.reel img:first-child{opacity:1}}
+.stage-pc,.stage-pc-phone{aspect-ratio:3/2}
+.stage-pc>img,.stage-pc-phone>img{inset:2%;width:96%;height:96%}
+.stage-phone .reel img{top:9%;height:89%}
