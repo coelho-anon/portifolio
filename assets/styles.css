@@ -163,22 +163,6 @@ footer{background:#0b1b3a;color:#fff;text-align:center;padding:1.2rem 1rem calc(
 .icon-only{padding:0 .6rem}
 
 /* ---- Project cards ---- */
-.p-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.6rem;margin-top:2.4rem;align-items:stretch}
-.p-card{display:flex;flex-direction:column;background:var(--panel);border:3px solid var(--line);box-shadow:6px 6px 0 var(--shadow);overflow:hidden;transition:transform .2s,box-shadow .2s}
-.p-card:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--shadow)}
-.p-media{position:relative;aspect-ratio:16/10;background:var(--art,var(--stage));border-bottom:3px solid var(--line);display:grid;place-items:center;overflow:hidden}
-.p-media img{width:100%;height:100%;object-fit:cover;display:block}
-.p-media img.is-icon{width:46%;height:auto;aspect-ratio:1;object-fit:contain;border:3px solid #0b1b3a;border-radius:22%;box-shadow:5px 5px 0 #0b1b3a}
-.p-type{position:absolute;top:12px;left:12px;background:var(--pink);color:#fff;font-weight:700;font-size:.8rem;letter-spacing:.08em;padding:.2rem .55rem;border:2px solid #0b1b3a}
-.p-body{display:flex;flex-direction:column;gap:.7rem;padding:1.3rem 1.3rem 1rem;flex:1}
-.p-body h3{font-size:1.6rem;line-height:1.1}
-.p-body p{color:var(--ink);font-size:1rem;line-height:1.55}
-.p-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:auto;padding-top:.3rem}
-.p-tags span{font-size:.8rem;font-weight:700;padding:.2rem .55rem;border:2px solid var(--line);color:var(--ink);background:transparent}
-.p-actions{display:flex;flex-wrap:wrap;gap:.6rem;padding:0 1.3rem 1.3rem}
-.p-actions .px{font-size:1rem;padding:.6rem 1rem}
-.p-actions .px{flex:0 0 auto}
-.p-actions .px span{font-family:inherit;white-space:nowrap;display:inline}
 
 /* ---- Side projects ---- */
 .side{margin-top:4rem}
@@ -207,8 +191,8 @@ footer{background:#0b1b3a;color:#fff;text-align:center;padding:1.2rem 1rem calc(
 .contact-side .ct{margin:0}
 
 @media(max-width:1000px){.s-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:900px){.p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-card{grid-template-columns:1fr}}
-@media(max-width:600px){.p-grid,.s-grid{grid-template-columns:1fr}.p-media img.is-icon{width:40%}}
+@media(max-width:900px){.contact-card{grid-template-columns:1fr}}
+@media(max-width:600px){.s-grid{grid-template-columns:1fr}}
 
 /* ---- Skill groups ---- */
 .sk-groups{display:grid;gap:1.1rem;margin-top:.2rem}
@@ -230,10 +214,6 @@ h1{font-family:"Nunito",system-ui,sans-serif;font-weight:900;letter-spacing:-.01
 .copy-ico:hover{transform:translate(-2px,-2px);background:var(--sun);color:#0b1b3a}
 .copy-ico svg{width:22px;height:22px}
 .copy-ico.done,.px.done{background:var(--sun);color:#0b1b3a}
-.p-media{position:relative;overflow:hidden}
-.p-media img.shot{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0;border-radius:0;box-shadow:none}
-.p-actions{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.p-actions .px{justify-content:center;white-space:nowrap}
 .sk{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.3rem;position:relative;padding-top:1.4rem}
 .sk b{font-size:1.05rem}
 .sk small{font-size:.85rem;font-weight:400;color:var(--muted)}
@@ -269,22 +249,49 @@ svg.slot-ico{color:var(--ink)}
   .hero-g>div,.hero-side,.hero-side .card{min-width:0;width:100%}
 }
 
-/* ---- projetos em destaque: linha larga; aparelhos 3D pré-renderizados, sem fundo (tools/render3d) ---- */
-.p-media{position:relative;aspect-ratio:4/3;height:auto;background:none;border:0;overflow:visible}
-.p-media>img,.reel img{position:absolute;inset:4%;width:92%;height:92%;object-fit:contain}
-.reel{position:absolute;inset:0}
-.stage-phone{aspect-ratio:1/1}
-.reel img{opacity:0;animation:reel 12s infinite}
-@keyframes reel{0%{opacity:0}2%{opacity:1}25%{opacity:1}27%{opacity:0}100%{opacity:0}}
-.p-type{z-index:1}
-@media (min-width:900px){
-  .p-grid{grid-template-columns:1fr;gap:2.4rem}
-  .p-card{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto;align-items:center}
-  .p-media{grid-column:1;grid-row:1/3}
-  .p-body{grid-column:2;grid-row:1;align-self:end}
-  .p-actions{grid-column:2;grid-row:2;align-self:start}
+/* ---- projetos em destaque: blocos de produto em largura total (sem card) ---- */
+.showcase{display:grid;gap:12px;margin:2rem 0 4rem}
+.tile{overflow:hidden;text-align:center;padding:clamp(56px,7vw,96px) 16px clamp(48px,6vw,80px);background:var(--tb);color:var(--tf)}
+.t-light{--tb:#f5f5f7;--tf:#1d1d1f;--tm:#515154}
+.t-white{--tb:#fff;--tf:#1d1d1f;--tm:#515154}
+.t-black{--tb:#000;--tf:#f5f5f7;--tm:#a1a1a6}
+.tile-copy{max-width:760px;margin:0 auto clamp(36px,5vw,60px)}
+.tile-kind{font-weight:700;font-size:.85rem;letter-spacing:.12em;color:var(--tm)}
+.tile h3{font-family:"Nunito",system-ui,sans-serif;font-weight:900;font-size:clamp(2.4rem,6.5vw,4.4rem);line-height:1.05;letter-spacing:-.025em;margin:.3rem 0 .8rem;color:var(--tf)}
+.tile-lead{font-size:clamp(1.15rem,2.1vw,1.55rem);line-height:1.4;max-width:34ch;margin:0 auto;color:var(--tf)}
+.tile-tags{margin-top:.9rem;font-size:.95rem;color:var(--tm)}
+.tile-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.5rem;border-radius:999px;border:1.5px solid var(--tf);color:var(--tf);font-weight:700;font-size:1.05rem;transition:opacity .2s}
+.pill.solid{background:var(--tf);color:var(--tb)}
+.pill:hover{opacity:.75}
+.pill:focus-visible{outline:3px solid #0071e3;outline-offset:3px}
+
+/* aparelhos: medidas em cqw, então escalam com o próprio tamanho */
+.phone,.laptop{container-type:inline-size}
+.phone-body{padding:3.2cqw;border-radius:15cqw;background:#0b0b0d;box-shadow:0 0 0 1.2cqw #a9abb0,0 0 0 1.7cqw #6b6d72,0 9cqw 16cqw -5cqw rgba(0,0,0,.4)}
+.phone-body img{display:block;width:100%;height:auto;aspect-ratio:9/20;object-fit:cover;border-radius:12cqw}
+.lid{padding:1.5cqw 1.5cqw 2cqw;border-radius:2.4cqw 2.4cqw .6cqw .6cqw;background:#0b0b0d;box-shadow:0 0 0 .3cqw #a9abb0;margin:0 6.5cqw}
+.screen{aspect-ratio:16/10;display:flex;flex-direction:column;overflow:hidden;border-radius:.7cqw;background:#000}
+.bar{height:5.5%;flex:none;display:flex;align-items:center;gap:.7cqw;padding:0 1.2cqw;background:#e9e9ec}
+.bar i{width:1cqw;height:1cqw;border-radius:50%;background:#ff5f57}.bar i:nth-child(2){background:#febc2e}.bar i:nth-child(3){background:#28c840}
+.bar span{margin:0 auto;padding:0 2cqw;border-radius:.6cqw;background:#fff;color:#515154;font:400 1.35cqw/1.8 system-ui,sans-serif;white-space:nowrap}
+.screen img{display:block;flex:1;min-height:0;width:100%;object-fit:cover}
+.deck{position:relative;height:2.3cqw;border-radius:0 0 8cqw 8cqw/0 0 2.3cqw 2.3cqw;background:linear-gradient(#f0f1f3,#c3c5ca 45%,#8b8d93);box-shadow:0 4cqw 5cqw -3cqw rgba(0,0,0,.45)}
+.deck::before{content:"";position:absolute;left:42%;width:16%;top:0;height:45%;border-radius:0 0 1cqw 1cqw;background:#97999f}
+
+.trio{display:flex;justify-content:center;align-items:center}
+.trio .phone{flex:none;width:clamp(150px,24vw,270px)}
+.trio .main{width:clamp(220px,30vw,330px);position:relative;z-index:2}
+.trio .side:first-child{margin-right:clamp(-70px,-2vw,-12px)}
+.trio .side:last-child{margin-left:clamp(-70px,-2vw,-12px)}
+.duo{position:relative;max-width:1100px;margin:0 auto}
+.duo .laptop{width:88%;margin-left:12%}
+.duo .over{position:absolute;left:2%;bottom:-2%;width:19%;z-index:2}
+.solo{max-width:1020px;margin:0 auto}
+@media (max-width:600px){
+  .trio .main{width:62vw}.trio .phone.side{width:48vw}
+  .trio .side:first-child{margin-right:-30vw}.trio .side:last-child{margin-left:-30vw}
+  .duo .laptop{width:100%;margin-left:0}
+  .duo .over{position:relative;left:auto;bottom:auto;width:52%;margin:-8% auto 0}
+  .solo .laptop{width:112%;margin-left:-6%}
 }
-@media (prefers-reduced-motion:reduce){.reel img{animation:none!important}.reel img:first-child{opacity:1}}
-.stage-pc,.stage-pc-phone{aspect-ratio:3/2}
-.stage-pc>img,.stage-pc-phone>img{inset:2%;width:96%;height:96%}
-.stage-phone .reel img{top:9%;height:89%}
