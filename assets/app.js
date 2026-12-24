@@ -373,6 +373,18 @@ $$(".rv").forEach(e=>io.observe(e));
 const hud=$("#hud");addEventListener("scroll",()=>hud.style.setProperty("--p",Math.min(1,scrollY/(document.documentElement.scrollHeight-innerHeight||1))),{passive:true});
 const nav=[...$$(".hnav a")];$$("main section[id]").forEach(s=>new IntersectionObserver(es=>es.forEach(n=>{if(n.isIntersecting)nav.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+s.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe(s));
 /* Copy the email address and confirm in the current language. */
-$$("[data-copy]").forEach(cb=>cb.addEventListener("click",()=>{const s=cb.querySelector("[data-i18n]");const t=s?s.textContent:"";navigator.clipboard.writeText(cb.dataset.copy).then(()=>{if(s)s.textContent=T[cur].copied;cb.classList.add("done");setTimeout(()=>{if(s)s.textContent=t;cb.classList.remove("done")},1800)}).catch(()=>{})}));
+// copy e-mail: floating "Copied!" bubble + check icon
+function copyText(v){
+  const old=()=>{const a=document.createElement("textarea");a.value=v;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();const ok=document.execCommand("copy");a.remove();return ok?Promise.resolve():Promise.reject()};
+  return navigator.clipboard?navigator.clipboard.writeText(v).catch(old):old();
+}
+$$("[data-copy]").forEach(btn=>{
+  const toast=btn.parentElement.querySelector(".copy-toast"),icon=btn.querySelector("use");let timer;
+  btn.addEventListener("click",()=>copyText(btn.dataset.copy).then(()=>{
+    clearTimeout(timer);
+    toast.textContent=T[cur].copied;toast.classList.add("show");btn.classList.add("done");icon.setAttribute("href","#i-check");
+    timer=setTimeout(()=>{toast.classList.remove("show");btn.classList.remove("done");icon.setAttribute("href","#i-copy")},1800);
+  }).catch(()=>{}));
+});
 const n=(navigator.language||"en").slice(0,2).toLowerCase();
 setLang(["pt","es"].includes(n)?n:"en");

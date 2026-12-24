@@ -295,3 +295,9 @@ svg.slot-ico{color:var(--ink)}
   .duo .over{position:relative;left:auto;bottom:auto;width:52%;margin:-8% auto 0}
   .solo .laptop{width:112%;margin-left:-6%}
 }
+
+/* balão "Copiado!" acima do botão de copiar */
+.copy-wrap{position:relative;display:inline-flex}
+.copy-toast{position:absolute;left:50%;bottom:calc(100% + 14px);transform:translate(-50%,6px);padding:.4rem .8rem;border-radius:8px;background:var(--ink);color:var(--panel);font-weight:700;font-size:.95rem;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;box-shadow:0 8px 18px -6px rgba(0,0,0,.45);transition:opacity .25s,transform .25s,visibility 0s .25s}
+.copy-toast::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink)}
+.copy-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .25s,transform .25s}
