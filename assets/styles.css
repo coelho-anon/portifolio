@@ -301,3 +301,17 @@ svg.slot-ico{color:var(--ink)}
 .copy-toast{position:absolute;left:50%;bottom:calc(100% + 14px);transform:translate(-50%,6px);padding:.4rem .8rem;border-radius:8px;background:var(--ink);color:var(--panel);font-weight:700;font-size:.95rem;white-space:nowrap;opacity:0;visibility:hidden;pointer-events:none;box-shadow:0 8px 18px -6px rgba(0,0,0,.45);transition:opacity .25s,transform .25s,visibility 0s .25s}
 .copy-toast::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink)}
 .copy-toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .25s,transform .25s}
+
+/* telas largas: aparelhos à esquerda, texto e botões à direita */
+@media (min-width:960px){
+  .tile{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);align-items:center;text-align:left;padding:72px max(24px,calc((100% - 1320px)/2))}
+  .tile .stage{grid-column:1;grid-row:1;width:100%;min-width:0}
+  .tile-copy{grid-column:2;grid-row:1;margin:0;max-width:440px}
+  .tile h3{font-size:clamp(2.4rem,3.8vw,3.4rem)}
+  .tile-lead{font-size:1.25rem;margin:0}
+  .tile-actions{justify-content:flex-start}
+  .trio .phone{width:clamp(150px,17vw,235px)}
+  .trio .main{width:clamp(200px,21vw,290px)}
+  .trio .side:first-child{margin-right:-2vw}
+  .trio .side:last-child{margin-left:-2vw}
+}
